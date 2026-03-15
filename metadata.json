@@ -1,0 +1,7 @@
+{
+  "name": "Copy of BHARAT RAKSHAK: Smart Disaster Coordination Platform",
+  "description": "A real-time intelligent coordination platform integrating satellite data, IoT sensors, and crowd-sourced alerts for situational awareness and predictive disaster response.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
